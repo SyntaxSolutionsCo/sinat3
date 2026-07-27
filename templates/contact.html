@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Kontakt - Silat Akademie Wien{% endblock %}
+{% block content %}
+    <h1>Kontaktieren Sie <span>uns</span></h1>
+    <p>Haben Sie Fragen zum Training oder möchten Sie ein Probetraining vereinbaren? Besuchen Sie uns oder rufen Sie uns an!</p>
+
+    <p><strong>Adresse:</strong> Währinger Gürtel 29 Eingang, Schumanngasse 2, 1180 Wien</p>
+    <p><strong>Telefon:</strong> <a href="tel:06509986862" style="color: var(--primary-orange); text-decoration: none;">0650 9986862</a></p>
+
+    <h2 style="margin-top: 30px;">Schreiben Sie uns</h2>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required placeholder="Ihr Name">
+
+        <label for="email">E-Mail:</label>
+        <input type="email" id="email" name="email" required placeholder="Ihre E-Mail-Adresse">
+
+        <label for="message">Nachricht:</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Ihre Nachricht..."></textarea>
+
+        <button type="submit">Nachricht senden</button>
+    </form>
+{% endblock %}

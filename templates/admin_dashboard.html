@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Admin Dashboard{% endblock %}
+{% block content %}
+    <h1>Admin <span>Dashboard</span></h1>
+    <p>Laden Sie neue Bilder hoch, die automatisch in der Galerie (Gallery) erscheinen werden.</p>
+
+    <form method="POST" enctype="multipart/form-data" style="margin-top: 30px; background: rgba(0,0,0,0.3); padding: 25px; border-radius: 8px;">
+        <label for="file">Bild auswählen (PNG, JPG):</label>
+        <input type="file" id="file" name="file" required style="margin-bottom: 20px;">
+        <button type="submit">Bild hochladen</button>
+    </form>
+
+    <div style="margin-top: 40px;">
+        <a href="{{ url_for('logout') }}" class="btn" style="background: #aa2222;">Abmelden (Logout)</a>
+    </div>
+{% endblock %}

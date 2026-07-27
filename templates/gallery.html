@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Gallery - Silat Akademie Wien{% endblock %}
+{% block content %}
+    <h1>Foto<span>galerie</span></h1>
+    <p>Einblick in unsere Trainingsräume, Akademie und Gemeinschaft.</p>
+
+    <div class="gallery-grid">
+        {% for img in images %}
+            <!-- Prikazujemo sve slike iz foldera osim logo-a i pozadine -->
+            {% if img not in ['logo.png', 'bg.png'] %}
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/' + img) }}" alt="Gallery Image">
+                </div>
+            {% endif %}
+        {% endfor %}
+    </div>
+{% endblock %}

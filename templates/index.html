@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Home - Silat Akademie Wien{% endblock %}
+{% block content %}
+    <h1>Willkommen an der <span>Silat Akademie Wien</span></h1>
+    <p>Erleben Sie traditionelle Kampfkunst, Selbstverteidigung und professionelles Training im Herzen von Wien.</p>
+    
+    <!-- Slideshow sa slikama 1.png do 4.png -->
+    <div class="slideshow-container">
+        <img src="{{ url_for('static', filename='images/1.png') }}" class="slide active" alt="Slide 1">
+        <img src="{{ url_for('static', filename='images/2.png') }}" class="slide" alt="Slide 2">
+        <img src="{{ url_for('static', filename='images/3.png') }}" class="slide" alt="Slide 3">
+        <img src="{{ url_for('static', filename='images/4.png') }}" class="slide" alt="Slide 4">
+    </div>
+
+    <h2>Unsere Trainingsphilosophie</h2>
+    <p>Silat ist nicht nur eine Kampfkunst, sondern ein Weg zur körperlichen Fitness, mentalen Stärke und Disziplin. Besuchen Sie uns und machen Sie ein Probetraining!</p>
+{% endblock %}
